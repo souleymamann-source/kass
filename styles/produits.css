@@ -1,0 +1,30 @@
+.liste-produits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.produit {
+  border: 1px solid #ddd;
+  padding: 10px;
+  width: 220px;
+  border-radius: 8px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.produit img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.produit h3 {
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+.produit p {
+  font-size: 1em;
+  color: #555;
+}

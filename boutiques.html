@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Boutiques - E-MARADI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles/boutique.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-amber-600">E-MARADI</h1>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-800 hover:text-amber-600">Accueil</a>
+                <a href="marche.html" class="text-gray-800 hover:text-amber-600">Marchés</a>
+                <a href="boutiques.html" class="text-amber-600 font-bold">Boutiques</a>
+                <a href="produits.html" class="text-gray-800 hover:text-amber-600">Produits</a>
+                <a href="news.html" class="text-gray-800 hover:text-amber-600">Actualités</a>
+                <a href="contact.html" class="text-gray-800 hover:text-amber-600">Contact</a>
+            </nav>
+            <a href="panier.html" class="relative text-gray-800 hover:text-amber-600">
+                <i class="fa-solid fa-cart-shopping text-2xl"></i>
+                <span id="cart-count" class="absolute -top-2 -right-2 bg-red-600 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+            </a>
+            <button class="md:hidden" id="mobile-menu-button">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden" id="mobile-menu">
+            <a href="index.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Accueil</a>
+            <a href="marche.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Marchés</a>
+            <a href="boutiques.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Boutiques</a>
+            <a href="produits.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Produits</a>
+            <a href="news.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Actualités</a>
+            <a href="contact.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Contact</a>
+        </div>
+    </header>
+
+    <main class="py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-center mb-12">
+                <h2 class="text-4xl font-bold text-center">Nos Boutiques Partenaires</h2>
+                <button id="creer-boutique-btn" class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-2 px-4 rounded">
+                    <i class="fa-solid fa-add"></i> Crée votre boutique
+                </button>
+            </div>
+
+            <!-- Filter Section -->
+            <section class="mb-8 flex justify-center">
+                <label for="marche-select" class="sr-only">Filtrer par marché</label>
+                <select id="marche-select" class="block w-full md:w-1/3 bg-white border border-gray-300 rounded-md py-2 px-4 shadow-sm focus:outline-none focus:ring-amber-500 focus:border-amber-500">
+                    <option value="tous">Tous les Marchés</option>
+                    <option value="central">Marché Central</option>
+                    <option value="katako">Marché ADS</option>
+                    <option value="sabon">Marché Yar KAssoua</option>
+                    <option value="sabon">Marché Yar Sonita</option>
+                    <option value="sabon">Marché Malamin Daga</option>
+                </select>
+            </section>
+
+            <!-- Boutiques Grid -->
+            <section id="boutiques-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Boutique Card 1 -->
+                <div class="boutique-card bg-white rounded-lg shadow-lg overflow-hidden" data-marche="central">
+                    <img src="https://via.placeholder.com/400x250" alt="Boutique A" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Boutique A</h3>
+                        <p class="text-gray-700 mb-4">Spécialisée dans les tissus et vêtements traditionnels.</p>
+                        <div class="flex items-center text-gray-600 mb-4">
+                            <i class="fa-solid fa-location-dot mr-2"></i>
+                            <span>Marché Central</span>
+                        </div>
+                        <a href="#" class="text-amber-600 hover:text-amber-800 font-bold">Visiter la boutique &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Boutique Card 2 -->
+                <div class="boutique-card bg-white rounded-lg shadow-lg overflow-hidden" data-marche="katako">
+                    <img src="https://via.placeholder.com/400x250" alt="Boutique B" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Boutique B</h3>
+                        <p class="text-gray-700 mb-4">Le meilleur de l'artisanat local et des souvenirs.</p>
+                        <div class="flex items-center text-gray-600 mb-4">
+                            <i class="fa-solid fa-location-dot mr-2"></i>
+                            <span>Marché Katako</span>
+                        </div>
+                        <a href="#" class="text-amber-600 hover:text-amber-800 font-bold">Visiter la boutique &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Boutique Card 3 -->
+                <div class="boutique-card bg-white rounded-lg shadow-lg overflow-hidden" data-marche="sabon">
+                    <img src="https://via.placeholder.com/400x250" alt="Boutique C" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Boutique C</h3>
+                        <p class="text-gray-700 mb-4">Épices, produits frais et saveurs du Niger.</p>
+                        <div class="flex items-center text-gray-600 mb-4">
+                            <i class="fa-solid fa-location-dot mr-2"></i>
+                            <span>Marché Sabon Gari</span>
+                        </div>
+                        <a href="#" class="text-amber-600 hover:text-amber-800 font-bold">Visiter la boutique &rarr;</a>
+                    </div>
+                </div>
+
+                 <!-- Boutique Card 4 -->
+                 <div class="boutique-card bg-white rounded-lg shadow-lg overflow-hidden" data-marche="central">
+                    <img src="https://via.placeholder.com/400x250" alt="Boutique D" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Boutique D</h3>
+                        <p class="text-gray-700 mb-4">Maroquinerie et articles en cuir.</p>
+                        <div class="flex items-center text-gray-600 mb-4">
+                            <i class="fa-solid fa-location-dot mr-2"></i>
+                            <span>Marché Central</span>
+                        </div>
+                        <a href="#" class="text-amber-600 hover:text-amber-800 font-bold">Visiter la boutique &rarr;</a>
+                    </div>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <!-- Modal pour créer une boutique -->
+    <div id="boutique-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2 class="text-2xl font-bold mb-4">Créer Votre Boutique</h2>
+            <form id="boutique-form">
+                <div class="mb-4">
+                    <label for="boutique-nom" class="block text-gray-700 font-bold mb-2">Nom de la boutique</label>
+                    <input type="text" id="boutique-nom" name="nom" class="w-full px-3 py-2 border rounded" required>
+                </div>
+                <div class="mb-4">
+                    <label for="boutique-marche" class="block text-gray-700 font-bold mb-2">Marché</label>
+                    <select id="boutique-marche" name="marche" class="w-full px-3 py-2 border rounded" required>
+                        <option value="central">Marché Central</option>
+                        <option value="katako">Marché Katako</option>
+                        <option value="sabon">Marché Sabon Gari</option>
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <label for="boutique-localisation" class="block text-gray-700 font-bold mb-2">Localisation détaillée</label>
+                    <input type="text" id="boutique-localisation" name="localisation" class="w-full px-3 py-2 border rounded" placeholder="Ex: Stand 15, allée principale" required>
+                </div>
+                <hr class="my-6">
+                <h3 class="text-xl font-bold mb-4">Vos Produits</h3>
+                <div id="produits-container">
+                    <!-- Les champs de produit seront ajoutés ici par JS -->
+                </div>
+                <button type="button" id="add-produit-btn" class="bg-gray-500 hover:bg-gray-600 text-white font-bold py-2 px-4 rounded mb-4">
+                    <i class="fa-solid fa-plus"></i> Ajouter un produit
+                </button>
+                <button type="submit" class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-2 px-4 rounded w-full">Créer la boutique</button>
+            </form>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 E-MARADI. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="./js/boutique.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

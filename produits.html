@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Produits - E-MARADI</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-amber-600">E-MARADI</h1>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-800 hover:text-amber-600">Accueil</a>
+                <a href="marche.html" class="text-gray-800 hover:text-amber-600">Marchés</a>
+                <a href="boutiques.html" class="text-gray-800 hover:text-amber-600">Boutiques</a>
+                <a href="produits.html" class="text-amber-600 font-bold">Produits</a>
+                <a href="news.html" class="text-gray-800 hover:text-amber-600">Actualités</a>
+                <a href="contact.html" class="text-gray-800 hover:text-amber-600">Contact</a>
+            </nav>
+            <a href="panier.html" class="relative text-gray-800 hover:text-amber-600">
+                <i class="fa-solid fa-cart-shopping text-2xl"></i>
+                <span id="cart-count" class="absolute -top-2 -right-2 bg-red-600 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+            </a>
+            <button class="md:hidden" id="mobile-menu-button" aria-label="Ouvrir le menu mobile">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden" id="mobile-menu">
+            <a href="index.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Accueil</a>
+            <a href="marche.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Marchés</a>
+            <a href="boutiques.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Boutiques</a>
+            <a href="produits.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Produits</a>
+            <a href="contact.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Contact</a>
+        </div>
+    </header>
+
+    <main class="py-12">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Tous Nos Produits</h2>
+
+            <!-- Filters and Sort -->
+            <div class="flex justify-center mb-8 space-x-4">
+                <select id="category-filter" class="px-4 py-2 border rounded">
+                    <option value="all">Toutes les catégories</option>
+                    <option value="vetements">Vêtements</option>
+                    <option value="alimentation">Alimentation</option>
+                    <option value="maison">Maison</option>
+                    <option value="artisanat">Artisanat</option>
+                    <option value="autre">Autre</option>
+                </select>
+                <select id="sort-order" class="px-4 py-2 border rounded">
+                    <option value="newest">Nouveaux en premier</option>
+                    <option value="oldest">Anciens en premier</option>
+                    <option value="price-low">Prix croissant</option>
+                    <option value="price-high">Prix décroissant</option>
+                </select>
+            </div>
+
+            <!-- Product Grid -->
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product Card 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col product-card">
+                    <img src="https://via.placeholder.com/300x200" alt="Chaussures Hommes" class="w-full h-48 object-cover">
+                    <div class="p-6 flex flex-col grow">
+                        <h3 class="text-xl font-bold mb-2">Chaussures Hommes</h3>
+                        <p class="text-gray-700 mb-4 grow">Description du produit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="text-2xl font-bold text-amber-600 price">10000 FCFA</span>
+                            <button class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-2 px-4 rounded add-to-cart">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col product-card">
+                    <img src="https://via.placeholder.com/300x200" alt="Robe Femme" class="w-full h-48 object-cover">
+                    <div class="p-6 flex flex-col grow">
+                        <h3 class="text-xl font-bold mb-2">Robe Femme</h3>
+                        <p class="text-gray-700 mb-4 grow">Description du produit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="text-2xl font-bold text-amber-600 price">7500 FCFA</span>
+                            <button class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-2 px-4 rounded add-to-cart">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col product-card">
+                    <img src="https://via.placeholder.com/300x200" alt="Sac à main" class="w-full h-48 object-cover">
+                    <div class="p-6 flex flex-col grow">
+                        <h3 class="text-xl font-bold mb-2">Sac à main</h3>
+                        <p class="text-gray-700 mb-4 grow">Description du produit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <div class="flex justify-between items-center mt-auto">
+                            <span class="text-2xl font-bold text-amber-600 price">6000 FCFA</span>
+                            <button class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-2 px-4 rounded add-to-cart">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Add more product cards as needed -->
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 E-MARADI. Tous droits réservés.</p>
+            <div class="flex justify-center space-x-6 mt-4">
+                <a href="#" class="hover:text-amber-500" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-amber-500" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-amber-500" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="./js/panier.js"></script>
+    <script src="js/produits.js"></script>
+</body>
+</html>

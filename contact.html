@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez-Nous - E-MARADI</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-amber-600">E-MARADI</h1>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-800 hover:text-amber-600">Accueil</a>
+                <a href="marche.html" class="text-gray-800 hover:text-amber-600">Marchés</a>
+                <a href="boutiques.html" class="text-gray-800 hover:text-amber-600">Boutiques</a>
+                <a href="produits.html" class="text-gray-800 hover:text-amber-600">Produits</a>
+                <a href="news.html" class="text-gray-800 hover:text-amber-600">Actualités</a>
+                <a href="contact.html" class="text-amber-600 font-bold">Contact</a>
+            </nav>
+            <a href="panier.html" class="relative text-gray-800 hover:text-amber-600">
+                <i class="fa-solid fa-cart-shopping text-2xl"></i>
+                <span id="cart-count" class="absolute -top-2 -right-2 bg-red-600 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+            </a>
+            <button class="md:hidden" id="mobile-menu-button">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden" id="mobile-menu">
+            <a href="index.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Accueil</a>
+            <a href="marche.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Marchés</a>
+            <a href="boutiques.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Boutiques</a>
+            <a href="produits.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Produits</a>
+            <a href="news.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Actualités</a>
+            <a href="contact.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Contact</a>
+        </div>
+    </header>
+
+    <main class="py-12">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Contactez-Nous</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold mb-6">Envoyez-nous un message</h3>
+                    <form action="#" method="POST">
+                        <div class="mb-4">
+                            <label for="name" class="block text-gray-700 font-bold mb-2">Nom</label>
+                            <input type="text" id="name" name="name" class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-gray-700 font-bold mb-2">Email</label>
+                            <input type="email" id="email" name="email" class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="message" class="block text-gray-700 font-bold mb-2">Message</label>
+                            <textarea id="message" name="message" rows="5" class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500" required></textarea>
+                        </div>
+                        <button type="submit" class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 px-6 rounded w-full">
+                            Envoyer
+                        </button>
+                    </form>
+                </div>
+                <!-- Contact Info & Map -->
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold mb-6">Nos Coordonnées</h3>
+                    <div class="space-y-4">
+                        <p class="flex items-center"><i class="fa-solid fa-location-dot mr-4 text-amber-600"></i> BP 123, Maradi, Niger</p>
+                        <p class="flex items-center"><i class="fa-solid fa-phone mr-4 text-amber-600"></i> +227 12 34 56 78</p>
+                        <p class="flex items-center"><i class="fa-solid fa-envelope mr-4 text-amber-600"></i> contact@e-maradi.com</p>
+                    </div>
+                    <div class="mt-8">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62463.3883076121!2d7.062181240498011!3d13.49849283853123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x11b6b5a39151707d%3A0x6e7899a48698c199!2sMaradi%2C%20Niger!5e0!3m2!1sfr!2s!4v1703192329623!5m2!1sfr!2s" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 E-MARADI. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Votre Panier - E-MARADI</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-amber-600">E-MARADI</h1>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-800 hover:text-amber-600">Accueil</a>
+                <a href="marche.html" class="text-gray-800 hover:text-amber-600">Marchés</a>
+                <a href="boutiques.html" class="text-gray-800 hover:text-amber-600">Boutiques</a>
+                <a href="produits.html" class="text-gray-800 hover:text-amber-600">Produits</a>
+                <a href="news.html" class="text-gray-800 hover:text-amber-600">Actualités</a>
+                <a href="contact.html" class="text-gray-800 hover:text-amber-600">Contact</a>
+            </nav>
+            <a href="panier.html" class="relative text-amber-600 font-bold">
+                <i class="fa-solid fa-cart-shopping text-2xl"></i>
+                <span id="cart-count" class="absolute -top-2 -right-2 bg-red-600 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+            </a>
+            <button class="md:hidden" id="mobile-menu-button" aria-label="Ouvrir le menu mobile">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden" id="mobile-menu">
+            <a href="index.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Accueil</a>
+            <a href="marche.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Marchés</a>
+            <a href="boutiques.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Boutiques</a>
+            <a href="produits.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Produits</a>
+            <a href="contact.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Contact</a>
+        </div>
+    </header>
+
+    <main class="py-12">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Votre Panier</h2>
+
+            <div id="cart-container" class="bg-white shadow-lg rounded-lg p-8">
+                <!-- Cart items will be injected here -->
+                <div id="cart-items-container"></div>
+
+                <!-- Cart Total -->
+                <div class="border-t mt-8 pt-6">
+                    <div class="flex justify-between items-center">
+                        <span class="text-2xl font-bold text-gray-800">Total</span>
+                        <span id="cart-total" class="text-2xl font-bold text-amber-600">0 FCFA</span>
+                    </div>
+                    <button id="checkout-button" class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 px-6 rounded w-full mt-6">
+                        Passer la Commande
+                    </button>
+                </div>
+                
+                <!-- Empty Cart Message -->
+                <div id="empty-cart-message" class="text-center py-12 hidden">
+                    <i class="fa-solid fa-cart-arrow-down text-6xl text-gray-300 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Votre panier est vide</h3>
+                    <p class="text-gray-600 mb-6">Parcourez nos produits pour trouver votre bonheur.</p>
+                    <a href="produits.html" class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 px-6 rounded">
+                        Voir les produits
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 E-MARADI. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="./js/panier.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Marchés de Maradi - E-MARADI</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-gray-100">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-amber-600">E-MARADI</h1>
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-800 hover:text-amber-600">Accueil</a>
+                <a href="marche.html" class="text-amber-600 font-bold">Marchés</a>
+                <a href="boutiques.html" class="text-gray-800 hover:text-amber-600">Boutiques</a>
+                <a href="produits.html" class="text-gray-800 hover:text-amber-600">Produits</a>
+                <a href="news.html" class="text-gray-800 hover:text-amber-600">Actualités</a>
+                <a href="contact.html" class="text-gray-800 hover:text-amber-600">Contact</a>
+            </nav>
+            <a href="panier.html" class="relative text-gray-800 hover:text-amber-600">
+                <i class="fa-solid fa-cart-shopping text-2xl"></i>
+                <span id="cart-count" class="absolute -top-2 -right-2 bg-red-600 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+            </a>
+            <button class="md:hidden" id="mobile-menu-button">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden" id="mobile-menu">
+            <a href="index.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Accueil</a>
+            <a href="marche.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Marchés</a>
+            <a href="boutiques.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Boutiques</a>
+            <a href="produits.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Produits</a>
+            <a href="news.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Actualités</a>
+            <a href="contact.html" class="block px-6 py-2 text-gray-800 hover:bg-amber-100">Contact</a>
+        </div>
+    </header>
+
+    <main class="py-12">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">Les Marchés de Maradi</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Marché Central -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="../assets/marche_maradi.jpg" alt="Marché Central" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Marché Central</h3>
+                        <p class="text-gray-700 mb-4">Le plus grand et le plus ancien marché de Maradi, un carrefour commercial vital pour toute la région.</p>
+                        <a href="boutiques.html?marche=central" class="text-amber-600 hover:text-amber-800 font-bold">Voir les boutiques &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Marché Katako -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://via.placeholder.com/400x250" alt="Marché Katako" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Marché ADS</h3>
+                        <p class="text-gray-700 mb-4">Spécialisé dans la vente de céréales, de bétail et de produits agricoles.</p>
+                        <a href="boutiques.html?marche=ads" class="text-amber-600 hover:text-amber-800 font-bold">Voir les boutiques &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Marché Sabon Gari -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://via.placeholder.com/400x250" alt="Marché Sabon Gari" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Marché Yar Kassoua</h3>
+                        <p class="text-gray-700 mb-4">Connu pour ses produits manufacturés, l'électronique et les articles de tous les jours.</p>
+                        <a href="boutiques.html?marche=yar_kassoua" class="text-amber-600 hover:text-amber-800 font-bold">Voir les boutiques &rarr;</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://via.placeholder.com/400x250" alt="Marché Sabon Gari" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Marché Yar Sonita</h3>
+                        <p class="text-gray-700 mb-4">Connu pour ses produits manufacturés, l'électronique et les articles de tous les jours.</p>
+                        <a href="boutiques.html?marche=yar_sonita class="text-amber-600 hover:text-amber-800 font-bold">Voir les boutiques &rarr;</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://via.placeholder.com/400x250" alt="Marché Sabon Gari" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Marché Malamin Daga</h3>
+                        <p class="text-gray-700 mb-4">Connu pour ses produits manufacturés, l'électronique et les articles de tous les jours.</p>
+                        <a href="boutiques.html?marche=malamin_daga" class="text-amber-600 hover:text-amber-800 font-bold">Voir les boutiques &rarr;</a>
+                    </div>
+                </div>
+                 <!-- You can add more markets here following the same structure -->
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 E-MARADI. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
